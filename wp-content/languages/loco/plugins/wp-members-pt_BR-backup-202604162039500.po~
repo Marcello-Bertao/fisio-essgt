@@ -1,0 +1,1265 @@
+# Translation of Plugins - WP-Members Membership Plugin - Stable (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - WP-Members Membership Plugin - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-11-11 15:03:33+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - WP-Members Membership Plugin - Stable (latest release)\n"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:579
+#: includes/class-wp-members-user-export.php:284
+msgid "User ID"
+msgstr "Id de usuário"
+
+#: includes/admin/tabs/class-wp-members-dropins-table.php:74
+#: includes/walkers/class-wp-members-walker-nav-menu.php:186
+msgid "Description"
+msgstr "Descrição"
+
+#: includes/admin/tabs/class-wp-members-dropins-table.php:73
+msgid "Version"
+msgstr "Versão"
+
+#: includes/admin/tabs/class-wp-members-dropins-table.php:72
+msgid "File"
+msgstr "Arquivo"
+
+#: includes/admin/tabs/class-wp-members-dropins-table.php:70
+msgid "Name"
+msgstr "Nome"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:577
+msgid "Subscription Type"
+msgstr "Tipo de Assinatura"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:868
+msgid "%s was updated"
+msgstr "%s atualizado"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:855
+msgid "%s was added"
+msgstr "%s adicionado"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:742
+msgid "Meta Key is required. Nothing was updated."
+msgstr "A Palavra-chave principal é obrigatória. Nada foi atualizado."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:741
+msgid "Field Label is required. Nothing was updated."
+msgstr "O campo é obrigatório. Nada foi atualizado."
+
+#: includes/admin/tabs/class-wp-members-dropins-table.php:117
+#: includes/admin/tabs/class-wp-members-fields-table.php:143
+msgid "Save Settings"
+msgstr "Salvar Configurações"
+
+#: includes/admin/tabs/class-wp-members-fields-table.php:142
+msgid "Delete Selected"
+msgstr "Apagar item Selecionado"
+
+#: includes/admin/class-wp-members-admin-posts.php:219
+#: includes/walkers/class-wp-members-walker-nav-menu.php:224
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:924
+msgid "Form field order updated."
+msgstr "Ordem dos campos atualizada."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:297
+msgid "Columns"
+msgstr "Colunas"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:293
+msgid "Rows"
+msgstr "Linhas"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:285
+msgid "Maximum Value"
+msgstr "Valor máximo"
+
+#: includes/admin/class-wp-members-admin-posts.php:305
+msgid "Status"
+msgstr "Status"
+
+#: includes/admin/class-wp-members-admin-posts.php:218
+msgid "Ok"
+msgstr "Ok"
+
+#: includes/admin/class-wp-members-admin-posts.php:197
+#: includes/admin/class-wp-members-admin-posts.php:349
+#: includes/admin/class-wp-members-admin-posts.php:370
+msgid "Hidden"
+msgstr "Oculto"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:566
+msgid "Drag and drop to reorder fields"
+msgstr "Arraste para ordenar os campos"
+
+#: includes/admin/class-wp-members-admin-api.php:324
+msgid "Your custom email message content."
+msgstr "Seu conteúdo de email personalizado."
+
+#: includes/admin/class-wp-members-admin-api.php:318
+msgid "Custom email"
+msgstr "Email personalizado"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:98
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:257
+msgid "Really Simple CAPTCHA"
+msgstr "Really Simple CAPTCHA"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:149
+msgid "Custom read more link (optional):"
+msgstr "Link leia mais personalizado (opcional):"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:159
+#: includes/admin/tabs/class-wp-members-fields-table.php:73
+msgid "Meta Key"
+msgstr "Meta Key"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:413
+msgid "Value"
+msgstr "Valor"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:844
+msgid "A value is required for hidden fields. Nothing was updated."
+msgstr "Um valor é necessário para campos ocultos. Nada foi atualizado."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:359
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:381
+msgid "Values (Displayed|Stored):"
+msgstr "Valores (Exibidos|Armazenados):"
+
+#: includes/class-wp-members-dialogs.php:85
+#: includes/class-wp-members-dialogs.php:102
+msgid "Click here"
+msgstr "Clique aqui"
+
+#: includes/class-wp-members-dialogs.php:92
+msgid "Password successfully changed!"
+msgstr "Senha alterada com sucesso!"
+
+#: includes/class-wp-members-dialogs.php:150
+#: includes/class-wp-members-dialogs.php:186
+msgid "Your information was updated!"
+msgstr "Dados atualizados!"
+
+#: includes/class-wp-members-dialogs.php:179
+msgid "Congratulations! Your registration was successful.<br /><br />You may now log in using the password that was emailed to you."
+msgstr "Parabéns! Seu registro foi realizado com sucesso.<br /><br />Agora você pode fazer login usando a senha que foi enviada para seu email."
+
+#: includes/class-wp-members-dialogs.php:184
+msgid "Sorry, that email address already has an account.<br />Please try another."
+msgstr "Desculpe, esse endereço de e-mail já esta associado a uma conta.<br />Por favor, tente usar outro email."
+
+#: includes/class-wp-members-dialogs.php:183
+msgid "Sorry, that username is taken, please try another."
+msgstr "Desculpe, nome de usuário já utilizado, por favor tente outro."
+
+#: includes/class-wp-members-dialogs.php:178
+msgid "This content is restricted to site members.  If you are an existing user, please log in.  New users may register below."
+msgstr "Este conteúdo é restrito a membros do site. Se você é um usuário registrado, por favor faça o login. Novos usuários podem registrar-se abaixo."
+
+#: includes/class-wp-members-dialogs.php:128
+msgid "Update this file"
+msgstr "Atualize este arquivo"
+
+#: includes/class-wp-members-dialogs.php:101
+msgid "Forgot username?"
+msgstr "Esqueceu o nome de usuário?"
+
+#: includes/class-wp-members-dialogs.php:57
+msgid "Confirm Password"
+msgstr "Confirme a senha"
+
+#: includes/class-wp-members-dialogs.php:55
+msgid "Biographical Info"
+msgstr "Informações Biográficas"
+
+#: includes/class-wp-members-dialogs.php:54
+msgid "Website"
+msgstr "Website"
+
+#: includes/class-wp-members-dialogs.php:53
+msgid "Confirm Email"
+msgstr "Confirme seu Email"
+
+#: includes/class-wp-members-dialogs.php:51
+msgid "Day Phone"
+msgstr "Telefone"
+
+#: includes/class-wp-members-dialogs.php:50
+msgid "Country"
+msgstr "País"
+
+#: includes/class-wp-members-dialogs.php:49
+msgid "Zip"
+msgstr "CEP"
+
+#: includes/class-wp-members-dialogs.php:48
+msgid "State"
+msgstr "Estado"
+
+#: includes/class-wp-members-dialogs.php:47
+msgid "City"
+msgstr "Cidade"
+
+#: includes/class-wp-members-dialogs.php:45
+msgid "Address 1"
+msgstr "Endereço"
+
+#: includes/class-wp-members-dialogs.php:44
+msgid "Last Name"
+msgstr "Sobrenome"
+
+#: includes/class-wp-members-dialogs.php:43
+msgid "First Name"
+msgstr "Nome"
+
+#: includes/admin/class-wp-members-admin-users.php:219
+msgid "That user is already active"
+msgstr "Este usuário já está ativo"
+
+#: includes/admin/class-wp-members-admin-users.php:210
+msgid "%s activated"
+msgstr "%s ativado"
+
+#: includes/admin/class-wp-members-admin-users.php:187
+msgid "No users selected"
+msgstr "Nenhum usuário selecionado"
+
+#: includes/admin/class-wp-members-admin-users.php:172
+msgid "%s users activated"
+msgstr "%s usuários ativados"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:215
+msgid "Other Settings"
+msgstr "Outras Configurações"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:166
+msgid "Subscription Settings"
+msgstr "Configurações de Assinatura"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:94
+msgid "Content"
+msgstr "Conteúdo"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:349
+msgid "Stored values delimiter:"
+msgstr "Delimitador de valores Armazenados:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:190
+msgid "hidden"
+msgstr "oculto"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:184
+msgid "image"
+msgstr "imagem"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:186
+msgid "url"
+msgstr "url"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-about.php:31
+#: includes/admin/tabs/class-wp-members-admin-tab-about.php:68
+msgid "About WP-Members"
+msgstr "Sobre WP-Members"
+
+#: includes/admin/class-wp-members-admin-posts.php:165
+msgid "%s Restriction"
+msgstr "%s Restrito"
+
+#: includes/admin/dialogs.php:83
+msgid "You have active settings that are not recommended."
+msgstr "Você tem configurações ativas que não são recomendadas."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:176
+msgid "email"
+msgstr "email"
+
+#: includes/class-wp-members-dialogs.php:221
+msgid "log out"
+msgstr "sair"
+
+#: includes/class-wp-members-dialogs.php:46
+msgid "Address 2"
+msgstr "Endereço 2"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:323
+msgid "Add to WP-Members Settings"
+msgstr "Adicionar às configurações do WP-Members"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:317
+msgid "Custom Post Types"
+msgstr "Tipos de Posts Personalizados"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:465
+msgid "Custom Post Type settings were updated"
+msgstr "Os Tipos de Posts Personalizados foram atualizados."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:180
+msgid "select (dropdown)"
+msgstr "Lista de Seleção"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:181
+msgid "multiple select"
+msgstr "mútiplas seleções"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:179
+msgid "multiple checkbox"
+msgstr "caixas de seleção múltiplas"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:182
+msgid "radio group"
+msgstr "Grupo de Rádio"
+
+#: includes/class-wp-members-dialogs.php:58
+#: includes/class-wp-members-forms.php:2229
+msgid "TOS"
+msgstr "TOS"
+
+#: includes/class-wp-members-dialogs.php:105
+#: includes/class-wp-members-dialogs.php:107
+msgid "Retrieve username"
+msgstr "Recuperar nome de usuário"
+
+#: includes/class-wp-members-dialogs.php:106
+msgid "Email Address"
+msgstr "Endereço de e-mail"
+
+#: includes/admin/class-wp-members-admin-api.php:471
+msgid "Retrieve Username"
+msgstr "Recuperar nome de usuário"
+
+#: includes/class-wp-members-dialogs.php:136
+msgid "An email was sent to %s with your username."
+msgstr "Um email foi enviado para %s com seu nome de usuário."
+
+#: includes/class-wp-members-dialogs.php:135
+msgid "Sorry, that email address was not found."
+msgstr "Desculpe... este endereço de email não foi encontrado."
+
+#: includes/admin/class-wp-members-admin-posts.php:32
+#: includes/admin/class-wp-members-admin-posts.php:35
+msgid "Hide"
+msgstr "Esconder"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:126
+msgid "Site Key"
+msgstr "Chave do site"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:127
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:143
+msgid "Secret Key"
+msgstr "Chave secreta"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:292
+msgid "Stylesheet"
+msgstr "Folha de estilos"
+
+#: includes/admin/class-wp-members-admin-users.php:33
+#: includes/admin/class-wp-members-admin-users.php:44
+#: includes/admin/class-wp-members-admin-users.php:89
+msgid "Activate"
+msgstr "Ativar"
+
+#: includes/api/api.php:152 includes/class-wp-members-dialogs.php:120
+#: includes/class-wp-members-dialogs.php:175
+#: includes/class-wp-members-shortcodes.php:1115
+#: includes/class-wp-members-user.php:212
+msgid "Register"
+msgstr "Cadastre-se"
+
+#: includes/api/api.php:110 includes/class-wp-members-dialogs.php:78
+#: includes/class-wp-members-shortcodes.php:1118
+msgid "Log In"
+msgstr "Login"
+
+#: includes/class-wp-members-dialogs.php:100
+msgid "Reset Password"
+msgstr "Redefinir senha"
+
+#: includes/admin/class-wp-members-admin-api.php:319
+#: includes/admin/class-wp-members-admin-api.php:321
+msgid "Subject"
+msgstr "Assunto"
+
+#: includes/class-wp-members-dialogs.php:56
+#: includes/class-wp-members-dialogs.php:77
+#: includes/class-wp-members-dialogs.php:172
+msgid "Password"
+msgstr "Senha"
+
+#: includes/admin/class-wp-members-products-admin.php:563
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:251
+#: includes/class-wp-members-forms.php:1218
+#: includes/class-wp-members-user-profile.php:145
+msgid "None"
+msgstr "Nenhum"
+
+#: includes/class-wp-members-dialogs.php:126
+#: includes/class-wp-members-user-export.php:291
+msgid "Username"
+msgstr "Nome de usuário"
+
+#: includes/class-wp-members-dialogs.php:79
+msgid "Remember Me"
+msgstr "Lembrar-me"
+
+#: includes/admin/class-wp-members-products-admin.php:119
+#: includes/class-wp-members-user-export.php:206
+msgid "Yes"
+msgstr "Sim"
+
+#: includes/class-wp-members-user-export.php:206
+msgid "No"
+msgstr "Não"
+
+#: includes/class-wp-members-dialogs.php:89
+msgid "New password"
+msgstr "Nova senha"
+
+#: includes/class-wp-members-dialogs.php:90
+msgid "Confirm new password"
+msgstr "Confirmar nova senha"
+
+#: includes/admin/class-wp-members-admin-posts.php:203
+#: includes/walkers/class-wp-members-walker-nav-menu.php:140
+msgid "Edit"
+msgstr "Editar"
+
+#: includes/admin/class-wp-members-admin-api.php:403
+msgid "Options"
+msgstr "Opções"
+
+#: includes/class-wp-members-dialogs.php:122
+msgid "Required field"
+msgstr "Campo obrigatório"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:185
+msgid "file"
+msgstr "arquivo"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:175
+msgid "text"
+msgstr "texto"
+
+#: includes/class-wp-members-dialogs.php:52
+#: includes/class-wp-members-forms.php:53
+msgid "Email"
+msgstr "E-mail"
+
+#: includes/admin/class-wp-members-admin-users.php:36
+#: includes/admin/class-wp-members-admin-users.php:47
+msgid "Export"
+msgstr "Exportar"
+
+#: includes/admin/class-wp-members-admin-api.php:670
+msgid "Settings"
+msgstr "Configurações"
+
+#: includes/admin/class-wp-members-admin-api.php:404
+msgid "Fields"
+msgstr "Campos"
+
+#: includes/class-wp-members-user-export.php:303
+msgid "IP"
+msgstr "IP"
+
+#: includes/admin/class-wp-members-products-admin.php:79
+#: includes/admin/class-wp-members-products-admin.php:801
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:578
+#: includes/class-wp-members-user-export.php:300
+msgid "Expires"
+msgstr "Expira"
+
+#: includes/admin/class-wp-members-products-admin.php:242
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:63
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:261
+msgid "Pages"
+msgstr "Páginas"
+
+#: includes/admin/class-wp-members-admin-api.php:406
+msgid "Emails"
+msgstr "Emails"
+
+#: includes/admin/dialogs.php:113
+msgid "You can %s change this here %s making sure the box next to \"Anyone can register\" is unchecked."
+msgstr "Você pode %s alterar isto aqui %s, certificando-se de que a caixa de seleção \"Qualquer um pode se registrar\" está desmarcada"
+
+#: includes/admin/dialogs.php:119
+msgid "You can %s change this here %s by checking the box next to \"Users must be registered and logged in to comment.\""
+msgstr "Você pode %s alterar isto aqui %s marcando a caixa próxima a \"Usuários devem registrar-se e ter feito login para comentar\""
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:613
+msgid "Manage Fields"
+msgstr "Gerenciar Campos"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:90
+msgid "Manage Options"
+msgstr "Opções de Gerenciamento"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:164
+msgid "Trial period"
+msgstr "Período de Experiência:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:227
+msgid "Notify admin"
+msgstr "Notificar Administrador:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:228
+msgid "Moderate registration"
+msgstr "Moderar Registro:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:228
+msgid "Holds new registrations for admin approval"
+msgstr "Intercepta novos registros para aprovação do administrador."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:230
+msgid "Ignore warning messages"
+msgstr "Ignorar Mensagens de Advertência:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:230
+msgid "Ignores WP-Members warning messages in the admin panel"
+msgstr "Ignora as mensagens de advertência do WP-Members no painel administrativo."
+
+#: includes/class-wp-members-user-profile.php:68
+msgid "WP-Members Additional Fields"
+msgstr "Campos Adicionais do WP-Members"
+
+#: includes/class-wp-members-dialogs.php:207
+#: includes/class-wp-members-user-profile.php:537
+msgid "Activate this user?"
+msgstr "Ativar usuário?"
+
+#: includes/class-wp-members-widget.php:39
+#: includes/class-wp-members-widget.php:82
+msgid "Login Status"
+msgstr "Estado do Login"
+
+#: includes/class-wp-members-widget.php:46
+msgid "Title:"
+msgstr "Tratamento:"
+
+#: includes/class-wp-members-dialogs.php:131
+msgid "Login Failed!"
+msgstr "Login falhou!"
+
+#: includes/class-wp-members-dialogs.php:132
+msgid "You entered an invalid username or password."
+msgstr "Você inseriu um nome de usuário ou senha inválidos."
+
+#: includes/class-wp-members-dialogs.php:133
+msgid "Click here to continue."
+msgstr "Clique aqui para continuar."
+
+#: includes/class-wp-members-dialogs.php:88
+#: includes/class-wp-members-dialogs.php:155
+msgid "Change Password"
+msgstr "Alterar Senha"
+
+#: includes/class-wp-members-dialogs.php:125
+msgid "Edit Your Information"
+msgstr "Edite suas Informações"
+
+#: includes/class-wp-members-dialogs.php:91
+msgid "Update Password"
+msgstr "Atualizar Senha"
+
+#: includes/class-wp-members-dialogs.php:95
+msgid "Reset Forgotten Password"
+msgstr "Reinicializar Senha Esquecida"
+
+#: includes/class-wp-members-dialogs.php:80
+msgid "Forgot password?"
+msgstr "Esqueceu a senha?"
+
+#: includes/deprecated.php:372
+msgid "We were unable to validate the public key."
+msgstr "Não foi possível validar a Chave Pública"
+
+#: includes/deprecated.php:376
+msgid "We were unable to validate the private key."
+msgstr "Não foi possível validar a Chave Privada"
+
+#: includes/deprecated.php:380
+msgid "The challenge parameter of the verify script was incorrect."
+msgstr "O parâmetro de desafio do script de verificação estava incorreto."
+
+#: includes/deprecated.php:384
+msgid "The CAPTCHA solution was incorrect."
+msgstr "A solução da CAPTCHA estava incorreta."
+
+#: includes/deprecated.php:388
+msgid "The parameters to verify were incorrect"
+msgstr "Os parâmetros de verificação estavam incorretos."
+
+#: includes/deprecated.php:392
+msgid "reCAPTCHA API keys are tied to a specific domain name for security reasons."
+msgstr "As chaves API (\"API Keys\") do reCAPTCHA  são atreladas a um nome específico de domínio por razões de segurança."
+
+#: includes/deprecated.php:396
+msgid "The reCAPTCHA server was not reached.  Please try to resubmit."
+msgstr "O servidor reCAPTCHA não foi alcançado. Por favor, tente reenviar."
+
+#: includes/class-wp-members-dialogs.php:168
+msgid "Login Failed!<br />You entered an invalid username or password."
+msgstr "Login falhou!<br />Você inseriu um nome de usuário ou senha inválida."
+
+#: includes/class-wp-members-dialogs.php:173
+#: includes/class-wp-members-dialogs.php:220
+msgid "log in"
+msgstr "log in"
+
+#: includes/class-wp-members-dialogs.php:167
+msgid "click here to log out"
+msgstr "clique aqui para fazer logout"
+
+#: includes/admin/dialogs.php:112
+msgid "Your WP settings allow anyone to register - this is not the recommended setting."
+msgstr "Suas configurações do WordPress permitem que qualquer um se registre. Esta não é uma configuração recomendada."
+
+#: includes/admin/dialogs.php:118
+msgid "Your WP settings allow anyone to comment - this is not the recommended setting."
+msgstr "Suas configurações do WordPress permitem que qualquer possa comentar. Esta não é uma configuração recomendada."
+
+#: includes/admin/dialogs.php:124
+msgid "Your WP settings allow full text rss feeds - this is not the recommended setting."
+msgstr "Suas configurações do WordPress permitem feeds RSS com texto completo. Esta não é uma configuração recomendada."
+
+#: includes/admin/dialogs.php:130
+msgid "You have set WP-Members to hold registrations for approval"
+msgstr "Você ajustou o WP-Members para interceptar seus registros de usuário para aprovação."
+
+#: includes/admin/dialogs.php:165
+msgid "Version:"
+msgstr "Versão:"
+
+#: includes/admin/dialogs.php:177
+msgid "Follow"
+msgstr "Siga"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:117
+msgid "reCAPTCHA Keys"
+msgstr "Chaves do reCAPTCHA"
+
+#: includes/admin/class-wp-members-admin-api.php:506
+msgid "Restricted post (or page), displays above the login/registration form"
+msgstr "Aviso para posts ou páginas restritos, exibido acima do formulário de login:"
+
+#: includes/admin/class-wp-members-admin-api.php:507
+msgid "Username is taken"
+msgstr "Aviso para nome de usuário já utilizado:"
+
+#: includes/admin/class-wp-members-admin-api.php:508
+msgid "Email is registered"
+msgstr "Aviso de email já registrado:"
+
+#: includes/admin/class-wp-members-admin-api.php:509
+msgid "Registration completed"
+msgstr "Aviso de processo de registro completo:"
+
+#: includes/admin/class-wp-members-admin-api.php:510
+msgid "User update"
+msgstr "Aviso de confirmação de atualização de dados do usuário:"
+
+#: includes/admin/class-wp-members-admin-api.php:511
+msgid "Passwords did not match"
+msgstr "Aviso de diferença nas senhas digitadas:"
+
+#: includes/admin/class-wp-members-admin-api.php:512
+msgid "Password changes"
+msgstr "Aviso de confirmação de alteração de senha:"
+
+#: includes/admin/class-wp-members-admin-api.php:513
+msgid "Username or email do not exist when trying to reset forgotten password"
+msgstr "Aviso para nome de usuário ou email não encontrado durante tentativa de reiniciar uma senha esquecida:"
+
+#: includes/admin/class-wp-members-admin-api.php:514
+msgid "Password reset"
+msgstr "Aviso de confirmação de reinicialização de senha:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-dialogs.php:67
+msgid "Dialogs and Error Messages"
+msgstr "Notificações e Mensagens de Erro"
+
+#: includes/class-wp-members-dialogs.php:59
+#: includes/class-wp-members-dialogs.php:223
+#: includes/class-wp-members-forms.php:2229
+msgid "Terms of Service"
+msgstr "Termos do Serviço"
+
+#: includes/class-wp-members-dialogs.php:174
+msgid "Forgot?"
+msgstr "Esqueceu?"
+
+#: includes/class-wp-members-dialogs.php:211
+msgid "Click here to log out."
+msgstr "Clique aqui para sair."
+
+#: includes/class-wp-members-dialogs.php:146
+msgid "CAPTCHA was not valid."
+msgstr "CAPTCHA inválido."
+
+#: includes/class-wp-members-dialogs.php:138
+msgid "You must enter a valid email address."
+msgstr "Você deve inserir um endereço de email válido."
+
+#: includes/class-wp-members-dialogs.php:117
+msgid "Input the code:"
+msgstr "Insira o código:"
+
+#: includes/class-wp-members-dialogs.php:115
+msgid "New User Registration"
+msgstr "Registro de Novo Usuário"
+
+#: includes/class-wp-members-dialogs.php:116
+msgid "Choose a Username"
+msgstr "Escolha um Nome de Usuário"
+
+#: includes/class-wp-members-dialogs.php:82
+msgid "New User?"
+msgstr "Novo usuário?"
+
+#: includes/class-wp-members-dialogs.php:162
+msgid "click to log out"
+msgstr "clique para sair"
+
+#: includes/class-wp-members-dialogs.php:158
+msgid "Begin using the site."
+msgstr "Comece a usar o site."
+
+#: includes/class-wp-members-dialogs.php:156
+#: includes/class-wp-members-dialogs.php:159
+#: includes/class-wp-members-dialogs.php:161
+#: includes/class-wp-members-dialogs.php:166
+msgid "You are logged in as %s"
+msgstr "Você está registrado como %s"
+
+#: includes/class-wp-members-dialogs.php:137
+msgid "Sorry, %s is a required field."
+msgstr "Desculpe, %s é um campo obrigatório."
+
+#: includes/class-wp-members-widget.php:50
+msgid "Redirect to (optional):"
+msgstr "Redirecionar para (opcional):"
+
+#: includes/admin/class-wp-members-admin-users.php:37
+#: includes/admin/class-wp-members-admin-users.php:48
+msgid "Export All Users"
+msgstr "Exportar Todos os Usuários"
+
+#: includes/class-wp-members-user-profile.php:532
+msgid "Deactivate this user?"
+msgstr "Desativar este usuário?"
+
+#: includes/class-wp-members-user-profile.php:527
+msgid "Reactivate this user?"
+msgstr "Reativar este usuário?"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:144
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:329
+#: includes/class-wp-members-dialogs.php:206
+#: includes/class-wp-members-user-profile.php:196
+msgid "(required)"
+msgstr "(obrigatório)"
+
+#: includes/class-wp-members-user-export.php:302
+msgid "Registered"
+msgstr "Registrado"
+
+#: includes/admin/class-wp-members-admin-users.php:406
+#: includes/class-wp-members-user-export.php:299
+msgid "Subscription"
+msgstr "Assinatura"
+
+#: includes/class-wp-members-user-export.php:293
+msgid "Activated?"
+msgstr "Ativado?"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:700
+msgid "Select a page"
+msgstr "Selecione uma página"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:277
+msgid "For creating a forgot password link in the login form"
+msgstr "Para criar um link no formulário de login para a senha esquecida "
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:148
+msgid "Number of words in excerpt:"
+msgstr "Número de palavras no resumo:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:126
+msgid "Auto Excerpt:"
+msgstr "Auto Resumo:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:247
+msgid "Attribution is appreciated!  Display \"powered by\" link on register form?"
+msgstr "Agradecemos a indicação! Mostrar link \"powered by\" no formulário de registro?"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:245
+msgid "Attribution"
+msgstr "Atribuição"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:123
+msgid "Show Excerpts"
+msgstr "Mostrar Resumos"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:573
+msgid "Registration Date"
+msgstr "Data de Registro"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:436
+#: includes/admin/tabs/class-wp-members-fields-table.php:146
+msgid "Add Field"
+msgstr "Adicionar Campo"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:149
+msgid "Edit Field"
+msgstr "Editar Campo"
+
+#: includes/class-wp-members-dialogs.php:225
+msgid "%sprint%s"
+msgstr "%simprimir%s"
+
+#: includes/class-wp-members-dialogs.php:224
+msgid "%sclose%s"
+msgstr "%sfechar%s"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:70
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:74
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:93
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:143
+msgid "(optional)"
+msgstr "(opcional)"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:216
+msgid "Required?"
+msgstr "Obrigatório?"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:154
+msgid "Field Label"
+msgstr "Nome do Campo"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:805
+msgid "Checked value is required for checkboxes. Nothing was updated."
+msgstr "O valor marcado é obrigatório para as caixas de seleção. Nada foi atualizado."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:756
+msgid "Sorry, \"%s\" is a <a href=\"https://codex.wordpress.org/Function_Reference/register_taxonomy#Reserved_Terms\" target=\"_blank\">reserved term</a>. Field was not added."
+msgstr "Desculpe, \"%s\" esta é um <a href=\"https://codex.wordpress.org/Function_Reference/register_taxonomy#Reserved_Terms\" target=\"_blank\">termo reservado</a>. O Campo não foi adicionado."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:165
+msgid "The database meta value for the field. It must be unique and contain no spaces (underscores are ok)."
+msgstr "O Valor do Metadados deve ser único para o campo. O nome deve ser exclusivo e não pode conter espaços (o sublinhado \"_\" é permitido)."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:69
+msgid "Set a custom email address"
+msgstr "Definir um endereço de e-mail personalizado"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:60
+msgid "You can customize the content of the emails sent by the plugin."
+msgstr "Você pode personalizar o conteúdo dos e-mails enviados pelo plugin."
+
+#: includes/admin/class-wp-members-admin-api.php:440
+msgid "Registration is Moderated"
+msgstr "O Registro é Moderado"
+
+#: includes/admin/class-wp-members-admin-api.php:422
+msgid "New Registration"
+msgstr "Novo Registro"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-dialogs.php:82
+msgid "Terms of Service (TOS)"
+msgstr "Termos de Serviço (TOS)"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:217
+msgid "To use Really Simple CAPTCHA, you must have the Really Simple CAPTCHA plugin installed and activated."
+msgstr "Para usar o \"Really Simple CAPTCHA\", você deve ter o plugin \"Really Simple CAPTCHA\" instalado e ativo."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:202
+msgid "Image type"
+msgstr "Tipo de Imagem"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:190
+msgid "Background color of image"
+msgstr "Cor de fundo da imagem"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:186
+msgid "Font color of characters"
+msgstr "Cor da fonte"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:183
+msgid "Height"
+msgstr "Altura"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:183
+msgid "Width"
+msgstr "Largura"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:178
+msgid "Number of characters"
+msgstr "Número de caracteres"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:174
+msgid "Characters for image"
+msgstr "Caracteres para imagem"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:74
+#: includes/admin/tabs/class-wp-members-admin-tab-dialogs.php:57
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:109
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:114
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:78
+#: includes/admin/tabs/class-wp-members-admin-tab-shortcodes.php:56
+msgid "Need help?"
+msgstr "Precisa de ajuda?"
+
+#: includes/admin/dialogs.php:166
+msgid "Quick Start Guide"
+msgstr "Guia de Início Rápido"
+
+#: includes/admin/dialogs.php:167
+msgid "Online User Guide"
+msgstr "Guia do Usuário"
+
+#: includes/admin/dialogs.php:136
+msgid "but you have not entered API keys.  You will need both a public and private key.  The CAPTCHA will not display unless a valid API key is included."
+msgstr "mas você não entrou com as chaves de API. Você vai precisar de uma chave \"pública\" e um \"privada\". O CAPTCHA não será exibido a menos que uma chave de API válida seja inserida."
+
+#: includes/admin/dialogs.php:135
+msgid "You have turned on reCAPTCHA"
+msgstr "Você ativou o reCAPTCHA"
+
+#: includes/class-wp-members-dialogs.php:145
+msgid "You must complete the CAPTCHA form."
+msgstr "Você precisa completar o formulário do CAPTCHA."
+
+#: includes/class-wp-members-dialogs.php:143
+#: includes/class-wp-members-dialogs.php:189
+msgid "Passwords did not match."
+msgstr "As senhas não coincidem."
+
+#: includes/class-wp-members-dialogs.php:83
+msgid "Click here to register"
+msgstr "Clique aqui para registrar-se"
+
+#: includes/class-wp-members-dialogs.php:127
+msgid "Update Profile"
+msgstr "Atualizar Perfil"
+
+#: includes/class-wp-members-dialogs.php:134
+msgid "Password fields cannot be empty"
+msgstr "Senhas digitadas não podem ser vazias"
+
+#: includes/class-wp-members-dialogs.php:154
+msgid "Edit My Information"
+msgstr "Editar minhas informações"
+
+#: includes/class-wp-members-dialogs.php:147
+msgid "There was an error processing the form."
+msgstr "Houve um erro processando o formulário."
+
+#: includes/class-wp-members-dialogs.php:75
+msgid "Existing Users Log In"
+msgstr "Login de Usuários"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:267
+msgid "Specify a login page (optional)"
+msgstr "Informe uma página de login (opcional)"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:266
+msgid "Login Page:"
+msgstr "Página de Login:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:125
+msgid "Show Registration Form"
+msgstr "Exibir Formulário de Registro"
+
+#: includes/class-wp-members-dialogs.php:69
+msgid "You are not logged in."
+msgstr "Você não está registrado."
+
+#: includes/class-wp-members-dialogs.php:204 includes/deprecated.php:400
+msgid "You have entered an incorrect code value. Please try again."
+msgstr "Você inseriu um código incorreto. Por favor tente novamente."
+
+#: includes/class-wp-members-widget.php:24
+msgid "Displays the WP-Members sidebar login."
+msgstr "Exibir a barra lateral de login do WP-Members."
+
+#: includes/class-wp-members-dialogs.php:148
+msgid "There was an error with the CAPTCHA form."
+msgstr "Ocorreu um erro com o form do CAPTCHA."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:680
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:711
+msgid "USE CUSTOM URL BELOW"
+msgstr "USE A URL PERSONALIZADA ABAIXO"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:124
+msgid "Show Login Form"
+msgstr "Exibir Form de Login"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:576
+msgid "Registration IP"
+msgstr "IP de Registro"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:406
+msgid "Visit plugin site for more information"
+msgstr "Visite o site do plugin para mais informações"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:317
+msgid "Checked by default?"
+msgstr "Selecionado por padrão?"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:310
+msgid "Accepted file types should be set like this: jpg|jpeg|png|gif"
+msgstr "Os tipos de arquivos aceitos são como estes: jpg | jpeg | png | gif"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:57
+msgid "Email Messages"
+msgstr "Mensagens de Email"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:93
+msgid "Email Signature"
+msgstr "Assinatura do Email"
+
+#: includes/admin/class-wp-members-admin-api.php:479
+msgid "Admin Notification"
+msgstr "Notificar ao Administrador"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:323
+msgid "CAPTCHA was updated for WP-Members"
+msgstr "o CAPTCHA foi atualizado para WP-Members"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:194
+msgid "Font size"
+msgstr "Tamanho da Fonte"
+
+#: includes/admin/dialogs.php:227 includes/admin/dialogs.php:240
+msgid "Latest from ButlerBlog"
+msgstr "Últimas notícias do ButlerBlog"
+
+#: includes/admin/dialogs.php:194 includes/admin/dialogs.php:198
+msgid "Latest from RocketGeek"
+msgstr "Últimas notícias do RocketGeek"
+
+#: includes/admin/dialogs.php:176
+msgid "A plugin developed by"
+msgstr "Plugin desenvolvido por"
+
+#: includes/admin/class-wp-members-admin-api.php:405
+msgid "Dialogs"
+msgstr "Notificações"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:245
+msgid "Update CAPTCHA Settings"
+msgstr "Atualizar Configurações do CAPTCHA"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:183
+msgid "password"
+msgstr "senha"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:276
+msgid "User Profile Page:"
+msgstr "Perfil do Usuário:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:304
+msgid "Custom Stylesheet:"
+msgstr "Página de Estilos Personalizada"
+
+#: includes/class-wp-members-dialogs.php:139
+msgid "The username cannot include non-alphanumeric characters."
+msgstr "O Nome de Usuário só pode conter caracteres alfanuméricos."
+
+#: includes/class-wp-members-dialogs.php:140
+msgid "Sorry, username is a required field"
+msgstr "Desculpe, Nome de Usuário é um campo obrigatório"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:309
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:336
+msgid "Update Settings"
+msgstr "Atualizar Configurações"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:178
+msgid "checkbox"
+msgstr "Caixa de Seleção"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:177
+msgid "textarea"
+msgstr "Área de Texto"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:172
+msgid "WP-Members emails were updated"
+msgstr "Emails do WP-Members foram atualizados"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:169
+#: includes/admin/tabs/class-wp-members-fields-table.php:74
+msgid "Field Type"
+msgstr "Tipo de Campo"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:717
+msgid "WP-Members fields were updated"
+msgstr "Campos do WP-Members foram atualizados"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:328
+msgid "Stored value if checked:"
+msgstr "Valor armazenado se selecionado:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:73
+msgid "Set a custom email name"
+msgstr "Defina um e-mail personalizado"
+
+#: includes/admin/class-wp-members-admin-api.php:456
+msgid "Registration is Moderated, User is Approved"
+msgstr "O Registro é Moderado, Usuário tem que ser Aprovado"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:305
+msgid "Accepted file types:"
+msgstr "Tipos de arquivos aceitos:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:182
+msgid "Image dimensions"
+msgstr "Dimensões da imagem"
+
+#: includes/admin/dialogs.php:175
+msgid "Thank you for using WP-Members"
+msgstr "Obrigado por usar o plugin WP-Members"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:198
+msgid "Width between characters"
+msgstr "Distancia entre caracteres"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:227
+msgid "Notify %s for each new registration? %s"
+msgstr "Notificar %s para cada novo registro? %s"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:272
+msgid "For creating a register link in the login form"
+msgstr "Para criar o link de registro no formulário de login"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:592
+msgid "WP-Members settings were updated"
+msgstr "Configurações do WP-Members foram atualizadas"
+
+#: includes/class-wp-members-dialogs.php:144
+msgid "Emails did not match."
+msgstr "Emails não coincidem."
+
+#: includes/class-wp-members-dialogs.php:119
+msgid "Reset Form"
+msgstr "Reiniciar Formulário"
+
+#: includes/class-wp-members-user-profile.php:587
+msgid "IP @ registration"
+msgstr "IP @ de registro"
+
+#: includes/class-wp-members-user-profile.php:68
+msgid "Additional Information"
+msgstr "Informações Adicionais"
+
+#: includes/class-wp-members-dialogs.php:160
+msgid "Click to log out"
+msgstr "Log In"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-dialogs.php:69
+msgid "You can customize the text for dialogs and error messages. Simple HTML is allowed %s etc."
+msgstr "Você pode customizar os textos a seguir. HTML simples é permitido."
+
+#: includes/admin/class-wp-members-admin-api.php:464
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:198
+msgid "Password Reset"
+msgstr "Redefinição de senha"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:149
+msgid "Add a Field"
+msgstr "Adicione um Campo"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-dialogs.php:127
+msgid "WP-Members dialogs were updated"
+msgstr "Notificações do WP-Members foram atualizadas"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:156
+msgid "The name of the field as it will be displayed to the user."
+msgstr "O nome do campo no formato que será exibido ao usuário."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-captcha.php:124
+msgid "reCAPTCHA requires an API key, consisting of a \"site\" and a \"secret\" key. You can sign up for a %s free reCAPTCHA key%s"
+msgstr "reCAPTCHA exige uma chave de API, que consiste em um \"site\" e uma chave \"secreta\". Você pode registrar-se para uma %s free reCAPTCHA key%s"
+
+#: includes/admin/dialogs.php:131
+msgid "but you have not changed the default message for \"Registration Completed\" under \"WP-Members Dialogs and Error Messages.\"  You should change this message to let users know they are pending approval."
+msgstr "mas você não mudou a mensagem padrão para \"Registro Concluído\" nas notificações e mensagens de erro do \"WP-Members\". Você deve alterar esta mensagem para que os usuários saibam que eles estão \"pendentes\" e aguardando a aprovação do Moderador."
+
+#. Plugin Name of the plugin
+#: wp-members.php
+msgid "WP-Members"
+msgstr "WP-Members"
+
+#. Author of the plugin
+#: wp-members.php
+msgid "Chad Butler"
+msgstr "Chad Butler"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:402
+msgid "Options should be Option Name|option_value,"
+msgstr "Campo Adicional deve conter Nome Campo | valor_campo,"
+
+#: includes/admin/dialogs.php:168
+msgid "FAQs"
+msgstr "FAQs"
+
+#: includes/class-wp-members.php:1736
+msgid "(more&hellip;)"
+msgstr "(more&hellip;)"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:62
+msgid "A list of shortcodes is available here."
+msgstr "Uma lista de atalhos está disponível aqui."
+
+#: includes/admin/dialogs.php:125
+msgid "You can %s change this here %s by changing \"For each article in a feed, show\" to \"Summary.\""
+msgstr "Você pode %s alterar isso aqui %s mudando a seleção \"Para cada artigo em um feed, mostre\" para a opção \"Resumo\"."
+
+#: includes/admin/tabs/class-wp-members-admin-tab-options.php:271
+msgid "Register Page:"
+msgstr "Página de Registro:"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-dialogs.php:90
+msgid "Update Dialogs"
+msgstr "Atualizar Notificações"
+
+#: includes/class-wp-members-dialogs.php:81
+msgid "Click here to reset"
+msgstr "Clique aqui para recuperar"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-emails.php:101
+msgid "Update Emails"
+msgstr "Atualizar Conteúdo dos Emails"
+
+#: includes/admin/class-wp-members-admin-api.php:322
+msgid "Body"
+msgstr "Corpo da mensagem"
+
+#. Plugin URI of the plugin
+#: wp-members.php
+msgid "https://rocketgeek.com"
+msgstr "https://rocketgeek.com"
+
+#: includes/admin/tabs/class-wp-members-fields-table.php:43
+msgid "delete"
+msgstr "excluir"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:751
+msgid "A field with that meta key already exists"
+msgstr "Já existe um campo com esta palavra-chave"
+
+#: includes/admin/tabs/class-wp-members-admin-tab-fields.php:744
+msgid "Meta Key must contain only letters, numbers, and underscores"
+msgstr "A palavra-chave meta deve conter apenas letras, números e sublinhado."
