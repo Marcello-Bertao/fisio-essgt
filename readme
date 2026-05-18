@@ -1,0 +1,33 @@
+# Fisio ESSGT
+
+Projeto desenvolvido para um sistema institucional para o Setor de Reabilitação da Escola Superior de Sargentos, com o objetivo de organizar o agendamento de consultas dos discentes e efetivo interno.
+
+## Sobre o projeto
+
+O Fisio ESSGT é um projeto web criado como parte do meu portfólio, utilizando WordPress como base para estruturação e gerenciamento do conteúdo. 
+A proposta do site é organizar os agendamentos de consultas de fisioterapia, com alimentação dos dados dos discentes via arquivo .CSV que pode ser exportado do sistema escolar, assim é possível fazer o agendamento das consultas somente com o RE (Registro Estastísco).
+
+## Tecnologias utilizadas
+
+- WordPress
+- PHP
+- HTML
+- CSS
+- JavaScript
+- MySQL
+
+## Funcionalidades
+
+- Página inicial institucional
+- Estrutura para páginas informativas
+- Área de contato
+- Organização de conteúdo via WordPress
+- Layout adaptável para diferentes dispositivos
+
+## Objetivo
+
+Este projeto foi desenvolvido com foco em prática de desenvolvimento web e construção de portfólio. Ele demonstra conhecimentos em configuração, personalização e manutenção de um projeto baseado em WordPress.
+
+## Autor
+
+Desenvolvido por Marcello Bertão.
